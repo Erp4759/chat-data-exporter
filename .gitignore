@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# PyQt
+*.ui.autosave
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Results and outputs
+output.xlsx
+parser_results_*.xlsx
+parser_results_*.csv
+parser_results_*.json
+
+# Test files (but keep example_domains.txt)
+test_domains.txt
+test_domains.csv
+test_*.txt
+test_*.csv
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Backups
+*_backup.*
+*_old.*
+*.bak

@@ -1,0 +1,3 @@
+example.com
+test-site.com
+sample-domain.org
