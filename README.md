@@ -1,4 +1,4 @@
-# Chat Data Exporter# WhatsApp & Telegram Contact Parser
+# Chat Data Exporter,  WhatsApp & Telegram Contact Parser
 
 
 
@@ -14,8 +14,7 @@ A fast, accurate PyQt6 desktop application for extracting WhatsApp and Telegram 
 
 
 
-## Features## Features## ✨ Recent Improvements (November 2025)
-
+ Features Features ✨ Recent Improvements (November 2025)
 
 
 - 🚀 **High Performance**: Async processing with aiohttp (~0.5s per domain)
