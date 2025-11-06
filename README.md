@@ -2,10 +2,6 @@
 
 
 
-A fast, accurate PyQt6 desktop application for extracting WhatsApp and Telegram contact information from websites.
-
-
-
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)A fast, accurate PyQt6 desktop application for extracting WhatsApp and Telegram contact information from websites.A high-performance desktop application (PyQt6) for extracting WhatsApp and Telegram contact information from hundreds of websites.
 
 ![PyQt6](https://img.shields.io/badge/PyQt6-6.0+-green.svg)
