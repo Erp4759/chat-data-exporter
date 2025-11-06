@@ -1,4 +1,4 @@
-# Chat Data Exporter# WhatsApp & Telegram Contact Parser# wa_tg_parser — WhatsApp/Telegram Contact Parser
+# Chat Data Exporter# WhatsApp & Telegram Contact Parser
 
 
 
@@ -62,15 +62,6 @@ Modern tabbed interface with input methods, settings, results, and logs.- ✅ **
 
 ## Installation
 
-## What I added
-
-### Prerequisites
-
-- Python 3.8 or higher## Installation- `scripts/setup_env.sh` — script to create a `.venv` virtual environment and install dependencies from `requirements.txt`.
-
-- pip (Python package installer)
-
-- **Improved parser** — 5-6x faster with much better contact detection
 
 ### Quick Start
 
